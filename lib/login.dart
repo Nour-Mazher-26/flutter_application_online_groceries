@@ -1,4 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_online_groceries/homescreen.dart';
+import 'package:flutter_application_online_groceries/signup.dart';
+import 'package:flutter_application_online_groceries/widgets/app_button.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -97,24 +100,9 @@ class LoginScreen extends StatelessWidget {
                 ),
               SizedBox(height: 30,),
 
-              Container(
-                padding: EdgeInsets.symmetric(
-                  vertical: 24.5
-                  ),
-                width: double.infinity,
-                decoration: BoxDecoration(
-                  color: Color(0xff53B175),
-                  borderRadius: BorderRadius.circular(19)
-                ),
-                child: Center(
-                  child: Text("Login",style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight(600),
-                    color: Colors.white,
-                  
-                  ),),
-                ),
-              ),
+             
+
+              App_Button(text: "login", buttoncolor: Color(0xff53B175)),
              SizedBox(height: 25,),
 
              Row(
@@ -123,12 +111,13 @@ class LoginScreen extends StatelessWidget {
                 Text("don't have an account?", style: TextStyle(
                   fontWeight: FontWeight(600)
                 ),),
-                Text("Singip", style: TextStyle(
+                Text("SingUp", style: TextStyle(
                   fontWeight: FontWeight(600),
                   color: Color(0xff53B175)
                 ),),
               ],
-             )
+             ),
+             
 
 
             ],
@@ -138,3 +127,4 @@ class LoginScreen extends StatelessWidget {
     );
   }
 }
+
