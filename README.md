@@ -1,17 +1,9 @@
-# flutter_application_online_groceries
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="494" height="1019" alt="Screenshot 2026-12-01 170037" src="https://github.com/user-attachments/assets/d3fd3675-024c-4bbe-a1de-92b6b2699613" />
+<img width="467" height="1006" alt="Screenshot 2026-12-01 170046" src="https://github.com/user-attachments/assets/58cc1811-301c-4127-855b-36c37c1ab39b" />
+<img width="465" height="949" alt="Screenshot 2026-12-01 170211" src="https://github.com/user-attachments/assets/3cd66341-19d9-4786-b6b6-7ae7711c7496" />
+<img width="465" height="1006" alt="Screenshot 2026-12-01 170804" src="https://github.com/user-attachments/assets/d3a9e23b-4fc4-4b0d-8788-059067b7a729" />
+<img width="467" height="962" alt="Screenshot 2026-12-01 165544" src="https://github.com/user-attachments/assets/6491a1d5-c7e2-4ccf-aa15-7f8738770472" />
+<img width="488" height="1010" alt="Screenshot 2026-12-01 170030" src="https://github.com/user-attachments/assets/5d0771d3-75ae-4bb1-8668-6fcc098a6576" />
+<img width="496" height="1008" alt="Screenshot 2026-12-01 172553" src="https://github.com/user-attachments/assets/5a0183d4-4fe6-4b13-9cec-2a139a84f877" />
+<img width="480" height="1004" alt="Screenshot 2026-12-01 172601" src="https://github.com/user-attachments/assets/75e29ca5-c43b-447c-b99a-fc1804b2f09f" />
+<img width="487" height="1013" alt="Screenshot 2026-11-30 235251" src="https://github.com/user-attachments/assets/8c0a21ba-783c-45ee-b3c7-0f8de2ccd9db" />
