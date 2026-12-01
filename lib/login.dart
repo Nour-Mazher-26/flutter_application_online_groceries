@@ -102,7 +102,7 @@ class LoginScreen extends StatelessWidget {
 
              
 
-              App_Button(text: "login", buttoncolor: Color(0xff53B175)),
+              App_Button(text: "login", buttoncolor: Color(0xff53B175),textColor: Colors.white,),
              SizedBox(height: 25,),
 
              Row(

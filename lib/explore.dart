@@ -54,7 +54,7 @@ class Explore extends StatelessWidget {
                  SizedBox(height:15 ,),
 
                 Row_Product(Image1: "assets/eggs.png", text1: "Dairy & Eggs", colorborder1: Color(0xffFDE598), color1: Color(0xffFDE598), 
-                Image2: "assets/beverages.png", text2: "Beverages", colorborder2: Color(0xffB7DFF5), color2: Color(0xffB7DFF5)),
+                Image2: "assets/beverages.png", text2: "Beverages", colorborder2: Color(0x40B7DFF5), color2: Color(0xffB7DFF5)),
                 
                  SizedBox(height:15 ,),
 

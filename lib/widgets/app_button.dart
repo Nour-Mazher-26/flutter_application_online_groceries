@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
 
 class App_Button extends StatelessWidget {
-  const App_Button({super.key, required this.text, required this.buttoncolor});
+  const App_Button({super.key, required this.text, required this.buttoncolor, required this.textColor});
   final String text;
   final Color buttoncolor;
+  final Color textColor;
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.symmetric(vertical: 24.5),
+      padding: EdgeInsets.symmetric(vertical: 14.5),
       width: double.infinity,
       decoration: BoxDecoration(
         color: buttoncolor,
@@ -20,7 +21,7 @@ class App_Button extends StatelessWidget {
           style: TextStyle(
             fontSize: 18,
             fontWeight: FontWeight(600),
-            color: Colors.white,
+            color: textColor,
           ),
         ),
       ),

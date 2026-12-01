@@ -258,7 +258,7 @@ class ProductDetail extends StatelessWidget {
           SizedBox(height: 23,),
           
           
-          App_Button(text: "Add To Basket", buttoncolor: Color(0xff53B175),),
+          App_Button(text: "Add To Basket", buttoncolor: Color(0xff53B175),textColor: Colors.white,),
             
               ],
             ),
