@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_online_groceries/widgets/accountHaeder.dart';
 import 'package:flutter_application_online_groceries/widgets/accountItems.dart';
-import 'package:flutter_application_online_groceries/widgets/app_button.dart';
 
 void main() {
   runApp(const MyApp());

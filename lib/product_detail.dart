@@ -29,6 +29,11 @@ class ProductDetail extends StatelessWidget {
                 Row(
                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
+                  InkWell(
+                    onTap: () {
+                      Navigator.pop(context);
+                    },
+                  ),
                   Icon(Icons.arrow_back , color: Color(0xff181725),
                   ),
                   Icon(Icons.ios_share , color: Color(0xff181725),

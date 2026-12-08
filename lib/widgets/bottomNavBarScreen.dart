@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_online_groceries/account.dart';
 import 'package:flutter_application_online_groceries/explore.dart';
-import 'package:flutter_application_online_groceries/explore2.dart';
 import 'package:flutter_application_online_groceries/favorurite.dart';
 import 'package:flutter_application_online_groceries/homescreen.dart';
 import 'package:flutter_application_online_groceries/myCart.dart';

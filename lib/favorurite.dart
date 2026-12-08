@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_online_groceries/widgets/app_button.dart';
-import 'package:flutter_application_online_groceries/widgets/failedScreen.dart';
 import 'package:flutter_application_online_groceries/widgets/favoruriteProduct.dart';
 
 void main() {
@@ -33,11 +32,13 @@ class FavoruriteScreen extends StatelessWidget {
               ),
             ),
 
-            SizedBox(height: 32.7),
+            SizedBox(height: 22.7),
 
             Divider(),
 
-            Favorurite_Product(
+          Expanded(child: ListView(
+            children: [
+                          Favorurite_Product(
               ImagePath: "assets/Sprite.png",
               NameProduct: "Sprite Can",
               CountProduct: "325ml,Price",
@@ -81,21 +82,75 @@ class FavoruriteScreen extends StatelessWidget {
             ),
 
             Divider(),
-
-            InkWell(
-              onTap: () {
-                showDialog(
-                  context: context,
-                  builder: (context) =>FailedScreen()
-                     
-                );
-              },
-            ),
+            ],
+          ),
+          ),
+           
 
             App_Button(
               text: "Add All To Cart",
               buttoncolor: Color(0xff53B175),
               textColor: Colors.white,
+
+              onTap: () {
+                showDialog(context: context, builder: (context) => Dialog(
+                backgroundColor: Colors.white,
+                    surfaceTintColor: Colors.transparent,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadiusGeometry.circular(18),
+                    ),
+
+                    child: Padding(
+                      padding: const EdgeInsets.all(24),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Align(
+                            alignment: AlignmentDirectional.centerStart,
+                            child: IconButton(
+                              onPressed: () => Navigator.pop(context),
+                              icon: const Icon(Icons.close),
+                            ),
+                          ),
+
+                          Image.asset("assets/failedScreen.png"),
+                          SizedBox(height: 25),
+                          Text(
+                            "Oops!Order Failed",
+                            style: TextStyle(
+                              fontSize: 28,
+                              fontWeight: FontWeight(600),
+                              color: Color(0xff181725),
+                            ),
+                          ),
+                          SizedBox(height: 10),
+                          Text(
+                            "Something went tembly wrong.",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight(400),
+                              color: Color(0xff7C7C7C),
+                            ),
+                          ),
+
+                          SizedBox(height: 30),
+
+                          App_Button(
+                            text: "Please Try Again",
+                            buttoncolor: Color(0xff53B175),
+                            textColor: Colors.white,
+                          ),
+
+                          App_Button(
+                            text: "Back to home",
+                            buttoncolor: Colors.white,
+                            textColor: Colors.black,
+                          ),
+                        ],
+                      ),
+                    ),
+                ));
+              },
             ),
           ],
         ),
@@ -103,6 +158,3 @@ class FavoruriteScreen extends StatelessWidget {
     );
   }
 }
-
-
-

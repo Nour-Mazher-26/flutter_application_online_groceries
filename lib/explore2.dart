@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_online_groceries/widgets/favoruriteProduct.dart';
 import 'package:flutter_application_online_groceries/widgets/search_box.dart';
 
 void main() {
