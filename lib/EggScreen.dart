@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_online_groceries/BevergesScreen.dart';
+import 'package:flutter_application_online_groceries/filtersScreen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -48,7 +49,11 @@ class EggScreen extends StatelessWidget {
 
                   Padding(
                     padding: const EdgeInsets.all(8.0),
-                    child: Icon(Icons.tune_sharp),
+                    child:IconButton(onPressed: ()=>Navigator.push(
+                      context,
+                       MaterialPageRoute(builder: (context)=>FiltersScreen())),
+                     icon: Icon(Icons.tune_sharp))
+                     ,
                   ),
                 ],
               ),
